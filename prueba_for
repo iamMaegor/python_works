@@ -1,0 +1,12 @@
+invitados = ["Vero", "Joako", "Mama", "Rodrigo"]
+invitado = 0
+
+print(f"Esta es tu lista de invitados: \n{invitados}")
+
+print("Está correcta o deseas añadir a alguien más?\n Ingresa 1 si está bien\n Ingresa 2 si deseas añadir a alguien")
+
+#Ojo al dejar invitados = 0 dentro del bucle, ya que se reiniciará el contador
+for x in invitados:
+    msg = f"Hola! {invitados[invitado]}, te invito a mi fiesta"
+    print(msg)
+    invitado += 1
